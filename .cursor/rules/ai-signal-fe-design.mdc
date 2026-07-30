@@ -1,0 +1,33 @@
+---
+description: Product UI and visual design rules for AI Signal frontend
+alwaysApply: true
+---
+
+# AI Signal Design Rules
+
+AI Signal should feel like a calm daily intelligence workspace for builders, PMs, founders, and curious readers.
+
+## UI Direction
+
+- Build app screens, not marketing pages.
+- Optimize for scanning, comparison, and quick follow-up.
+- Put signal source, trust, impact, and audience fit close to the title.
+- Keep cards/panels compact with radius 8px or less unless a shared component says otherwise.
+- Avoid nested cards and decorative gradient/orb backgrounds.
+- Keep the palette balanced: neutral surfaces plus restrained green/blue/amber status accents.
+
+## Interaction Patterns
+
+- Filters should use tabs, segmented controls, checkboxes, or select menus.
+- Binary preferences should use toggles/checkboxes.
+- Numeric preference controls should use sliders, steppers, or inputs.
+- Icon buttons need accessible labels/tooltips.
+- Loading, empty, and error states should keep the same layout footprint where possible.
+
+## Tailwind And Tokens
+
+- Prefer CSS variables from `app/globals.css` and semantic utilities.
+- Do not scatter random hex values through JSX.
+- Text must fit its container across mobile and desktop.
+- Do not scale font size with viewport width.
+

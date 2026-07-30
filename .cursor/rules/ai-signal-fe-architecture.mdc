@@ -1,0 +1,28 @@
+---
+description: Frontend architecture, minimal-change rules, and API boundaries for AI Signal
+alwaysApply: true
+---
+
+# AI Signal Frontend Architecture
+
+Read `AGENTS.md`, `STRUCTURE.md`, and `SKILLS.md` before non-trivial work.
+
+## Layers
+
+- `app/` — route composition, layouts, loading/error files.
+- `components/` — reusable UI when duplication appears.
+- `lib/` — API client, pure helpers, mappers, mock fallbacks.
+
+Do not put raw REST calls throughout components. Do not put LLM or scraping integrations in the frontend.
+
+## Minimal Change Rules
+
+- Reuse existing route/API patterns first.
+- Keep screens work-focused and dense enough for repeat daily use.
+- Add one domain helper/module only when the current file is clearly doing too much.
+- Avoid broad refactors, token rewrites, or dependency churn unless requested.
+
+## Verification
+
+Run `make check` before finishing frontend changes.
+
